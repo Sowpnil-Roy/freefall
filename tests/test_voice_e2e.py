@@ -108,6 +108,11 @@ def test_noise_tags_are_not_a_request():
         "থামুন",
         "থামো থামো",
         "বন্ধ করো",
+        "থামাও",
+        "থামান",
+        "বন্ধ করুন",
+        "বাতিল",
+        "বাতিল করো",
     ],
 )
 def test_stop_words(text):
